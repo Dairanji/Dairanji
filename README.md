@@ -23,8 +23,8 @@ Aspiring Data Analyst with a B.Sc. in Computer Science and 2.5+ years of experie
 ## 📊 Data Analysis
 | Project Link | Completion Date | Tools | Project Description |
 |---|---|---|---|
-| [JobMarket-Insights](https://github.com/Dairanji/Job-Market-Analysis) | July 2026 | SerpAPI, MySQL, SQL, Power BI, DAX | Built a pipeline that collects IT job listings across 42 Indian cities, cleans and de-duplicates them into a 222-record MySQL dataset, and uses SQL and Power BI to show hiring volume by city, top hiring companies and employment type. |
 | [MSP-Gap-Tracker](https://github.com/Dairanji/msp-gap-tracker) | December 2026 | MySQL, SQL, Power BI, DAX | Cleaned 5 years of Agmarknet mandi prices in MySQL and compared about 1.94 million records with the government MSP. Built a 3-page Power BI dashboard showing that 33.5% of records sold below MSP, with Maize and Paddy worst and Madhya Pradesh leading the priority mandi list. |
+| [JobMarket-Insights](https://github.com/Dairanji/Job-Market-Analysis) | July 2026 | SerpAPI, MySQL, SQL, Power BI, DAX | Built a pipeline that collects IT job listings across 42 Indian cities, cleans and de-duplicates them into a 222-record MySQL dataset, and uses SQL and Power BI to show hiring volume by city, top hiring companies and employment type. |
 
 ## 📗 Excel
 | Project Link | Completion Date | Functions & Features | Project Description |
