@@ -29,8 +29,7 @@ Aspiring Data Analyst with a B.Sc. in Computer Science and 2.5+ years of experie
 ## 📗 Excel
 | Project Link | Completion Date | Functions & Features | Project Description |
 |---|---|---|---|
-| [US-Healthcare-Excel-Dashboard](https://github.com/Dairanji/US-Healthcare-Excel-Dashboard) | August 2026 | PIVOT TABLE, PIVOT CHART, SLICER, KPI CARDS, CALCULATED COLUMNS, DASHBOARD | Built an interactive dashboard on 10,000 patient records to study demographics, billing cost and hospital resources. Found Cancer is the costliest condition (~$39.7K average), Emergency admissions cost the most, and Elective stays are ~35% shorter than Emergency and Urgent stays. |
-| [India-CPI-Inflation-Excel-Analysis](https://github.com/Dairanji/India-CPI-Inflation-Excel-Analysis) | August 2026 | SUMIF, AVERAGEIFS, CORREL, INDEX/MATCH, SUBTOTAL, EXCEL TABLES, INTERPOLATION, CHARTS | Analysed India's Consumer Price Index from Jan 2013 to May 2023 to answer five questions on basket contribution, inflation trend, food prices, COVID-19 impact and oil-price links. Found 2022 was the highest-inflation year (peak 7.8% in April 2022) and Food is the largest CPI bucket (47.5%, equal-weighted). |
+| [Receivables-Ageing-MIS-Excel-Dashboard](https://github.com/Dairanji/Receivables-Ageing-MIS-Excel-Dashboard) | December 2026 | XLOOKUP, SUMIFS, COUNTIFS, IF, IFS, PIVOT TABLE, PIVOT CHART, SLICER, KPI CARDS, CONDITIONAL FORMATTING | Built an interactive Accounts Receivable & Ageing MIS dashboard to track invoice due dates, overdue buckets (0-30, 31-60, 61-90, 90+ days), customer credit exposure, and collection efficiency across regions for faster follow-ups and cash-flow visibility. |
 
 
 ## 📈 Power BI
