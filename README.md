@@ -3,11 +3,11 @@
 ## 🙋‍♂️ About
 Hi, I'm Shayantan Mitra 👋
 
-Aspiring Data Analyst with a B.Sc. in Computer Science and 2.5+ years of experience in business operations, SAP-based reporting, and data management at RCF Ltd. Passionate about transforming raw data into actionable insights using Excel, SQL, Power BI, and Python. Currently on track to completing my Professional Certification in Data Analytics with GenAI by IITM Pravartak from Coding Ninjas.
+MIS & Data Reporting Analyst with a B.Sc. in Computer Science and 2.5+ years of experience in sales operations, SAP SD billing, stock reconciliation, and government MIS reporting at RCF Ltd. Focused on automating workflows and turning raw operational data into actionable insights using Advanced Excel, Power Query, SQL, and Power BI. Currently completing the Professional Certification in Data Analytics with GenAI by IITM Pravartak from Coding Ninjas.
 
-- Skilled in Data Analysis, Data Visualization, Business Reporting, and Dashboard Development
-- Experienced with Excel, SQL, Power BI, SAP SD, Python, and Data Cleaning
-- Interested in Business Intelligence, Financial Analytics, and Data-Driven Decision Making
+- Skilled in Data Analysis, Business Reporting, Data Cleaning, Reconciliation, and Interactive Dashboard Development
+- Experienced with Advanced Excel, Power Query, SQL (MySQL), Power BI, DAX, and SAP SD
+- Focused on Commercial Operations, Supply Chain Analytics, Sales MIS, and Business Intelligence
 
 "Turning data into insights and insights into decisions."
 
