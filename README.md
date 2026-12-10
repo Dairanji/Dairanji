@@ -29,7 +29,7 @@ Aspiring Data Analyst with a B.Sc. in Computer Science and 2.5+ years of experie
 ## 📗 Excel
 | Project Link | Completion Date | Functions & Features | Project Description |
 |---|---|---|---|
-| [Receivables-Ageing-MIS-Excel-Dashboard](https://github.com/Dairanji/Receivables-Ageing-MIS-Excel-Dashboard) | December 2026 | XLOOKUP, SUMIFS, COUNTIFS, IF, IFS, PIVOT TABLE, PIVOT CHART, SLICER, KPI CARDS, CONDITIONAL FORMATTING | Built an interactive Accounts Receivable & Ageing MIS dashboard to track invoice due dates, overdue buckets (0-30, 31-60, 61-90, 90+ days), customer credit exposure, and collection efficiency across regions for faster follow-ups and cash-flow visibility. |
+| [Receivables-Ageing-MIS-Excel-Dashboard](https://github.com/Dairanji/Receivables-Ageing-MIS-Excel-Dashboard) | December 2026 | Power Query, ETL, Data Cleaning, IF, Pivot Table, Pivot Chart, KPI Cards, Dashboard | Built an interactive Accounts Receivable & Ageing MIS dashboard to track invoice due dates, overdue buckets (0-30, 31-60, 61-90, 90+ days), customer credit exposure, and collection efficiency across regions for faster follow-ups and cash-flow visibility. |
 
 
 ## 📈 Power BI
