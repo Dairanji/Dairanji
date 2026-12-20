@@ -37,11 +37,6 @@ MIS & Data Reporting Analyst with a B.Sc. in Computer Science and 2.5+ years of 
 |---|---|---|---|
 | [Sales Performance MIS](https://github.com/Dairanji/powerbi-sales-performance-mis) | December 2026 | Built a one-page Power BI MIS for a sales head to compare sales, profit, orders and on-time delivery with the previous month. Cleaned 178K order lines in Power Query, built a date table and DAX comparison windows with slicers, and flagged a source-data break from Oct 2017 instead of hiding it. | [Download](https://github.com/Dairanji/powerbi-sales-performance-mis/blob/main/Sales_Performance_MIS.pbix) |
 
-## 💾 SQL
-| Project Link | Completion Date | Functions & Features | Project Description |
-|---|---|---|---|
-| [Retail-Sales-Analysis-SQL](https://github.com/Dairanji/Retail-Sales-Analysis-SQL) | November 2026 | JOIN, GROUP BY / HAVING, CTEs, window functions (LAG), views, CASE, date functions, UPDATE with JOIN | A SQL case study on 5,000 retail transactions. Duplicates, 20 wrong prices and missing locations are fixed in a separate layer of tables and views, leaving the raw tables untouched, before analysing product, category and customer performance. Home & Kitchen brings in 31% of sales, and only 7 of 989 buying customers purchase more than 30 units. |
-
 
 ## 🤝 Connect With Me
 - [LinkedIn](https://www.linkedin.com/in/shayantanmitra96/)
