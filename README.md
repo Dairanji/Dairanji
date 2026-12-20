@@ -35,9 +35,7 @@ MIS & Data Reporting Analyst with a B.Sc. in Computer Science and 2.5+ years of 
 ## 📈 Power BI
 | Project Link | Completion Date | Project Description | Dashboard |
 |---|---|---|---|
-| [E-Commerce-Order-Power-BI-Dashboard](https://github.com/Dairanji/E-Commerce-Order-Power-BI-Dashboard) | October 2026 | Built a 5-page Power BI dashboard on 2,500 orders across 14 countries to track sales targets and customer behaviour. Used DAX measures, slicers and a map-to-matrix drill-through; found sales at 95.8% of target (55 of 92 POCs below) and 42% of customers who never ordered. | [Download](https://github.com/Dairanji/E-Commerce-Order-Power-BI-Dashboard/raw/main/E_Commerce_Order_Project.pbix) |
-| [Weather-Report-India-Power-BI-Dashboard](https://github.com/Dairanji/Weather-Report-India-Power-BI-Dashboard) | September 2026 | Built a Power BI dashboard for 28 Indian cities from the WeatherAPI JSON feed, showing current conditions, a 7-day forecast, chance of rain and PM10-based air quality. Used Power Query to combine 28 API queries and DAX for unit formatting and pollutant colour rules. | [Download](https://github.com/Dairanji/Weather-Report-India-Power-BI-Dashboard/raw/main/weather_report_india_portfolio_project.pbix) |
-
+| [Sales Performance MIS](https://github.com/Dairanji/powerbi-sales-performance-mis) | December 2026 | Built a one-page Power BI MIS for a sales head to compare sales, profit, orders and on-time delivery with the previous month. Cleaned 178K order lines in Power Query, built a date table and DAX comparison windows with slicers, and flagged a source-data break from Oct 2017 instead of hiding it. | [Download](https://github.com/Dairanji/powerbi-sales-performance-mis/blob/main/Sales_Performance_MIS.pbix) |
 
 ## 💾 SQL
 | Project Link | Completion Date | Functions & Features | Project Description |
