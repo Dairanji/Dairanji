@@ -30,6 +30,7 @@ MIS & Data Reporting Analyst with a B.Sc. in Computer Science and 2.5+ years of 
 | Project Link | Completion Date | Functions & Features | Project Description |
 |---|---|---|---|
 | [Receivables-Ageing-MIS-Excel-Dashboard](https://github.com/Dairanji/Receivables-Ageing-MIS-Excel-Dashboard) | December 2026 | Power Query, ETL, Data Cleaning, IF, Pivot Table, Pivot Chart, KPI Cards, Dashboard | Built an interactive Accounts Receivable & Ageing MIS dashboard to track invoice due dates, overdue buckets (0-30, 31-60, 61-90, 90+ days), customer credit exposure, and collection efficiency across regions for faster follow-ups and cash-flow visibility. |
+| [Call Center Dialer Operations & MIS Dashboard](https://github.com/Dairanji/Call-Center-MIS-Excel-Dashboard) | December 2026 | POWER QUERY, PIVOT TABLES, CALCULATED FIELDS, PIVOT CHARTS, SLICERS, KPI CARDS, DASHBOARD | Built a call center MIS dashboard on 10,000 records of practice data, cleaned with Power Query. It tracks 2.81M offered calls, a 94.68% connect rate, a 5.32% abandon rate and 9.00 minutes average handle time, with slicers for year, region, channel, queue and tier. |
 
 
 ## 📈 Power BI
